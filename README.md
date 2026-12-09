@@ -8,21 +8,18 @@
 
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome Cloud Data Lakehouse — Open Table Formats, Catalogs, Query Engines &amp; SaaS Platforms" width="100%" />
 
+<br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-[![GitHub_Stars](https://shields.io)](https://github.com)
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Data-Lakehouse?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Data-Lakehouse/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Data-Lakehouse?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Data-Lakehouse/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -149,3 +146,52 @@ Below is a detailed comparison of commercial Cloud Data Lakehouse platforms and 
 | **[Snowflake AI Data Cloud](https://snowflake.com)** | **~$90B–$120B Public Market Cap** (NYSE: SNOW) | ❄️ Multi-cloud data platform supporting Snowflake-managed and externally-managed Apache Iceberg tables alongside Snowpark and Cortex AI. | Apache Iceberg (Read/Write & Polaris Catalog), Parquet, Dynamic Tables, Hybrid Tables | **Consumption-based** (Compute starts at **$2.00/credit** Standard; **$3.00/credit** Enterprise; Storage ~$23/TB/mo) | **No permanent free tier**; **30-day free trial** with **$400 in free compute/storage credits** |
 
 | **[Starburst Galaxy](https://starburst.io)** | **$3.35B Valuation** ($414M+ raised, Series D unicorn; Trino creators) | 🌟 Fully managed **Trino** Iceberg lakehouse platform featuring automated Iceberg table maintenance, Warp Speed caching, and cross-cloud federation. | Apache Iceberg, Delta Lake, Hive, 50+ federated connectors, fine-grained attribute access control | **Credit-based** (Starts at **$0.25/credit** on-demand; Enterprise custom-quoted) | **Permanent Free Tier**: Up to **$500 in free usage credits** / ongoing free developer tier for small clusters |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Category | Description & Lakehouse Capabilities |
+|:---|:---|:---|
+| **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers) | 🗄️ Object Storage | High-performance, S3-compatible distributed object storage powering on-prem and multi-cloud data lakehouses. |
+| **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers) | ⚡ OLAP Engine | Columnar analytical database with native Apache Iceberg, Delta Lake, and S3 zero-copy lakehouse querying. |
+| **[Apache Spark](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers) | 🔥 Distributed Compute | Unified analytics engine for large-scale ETL, streaming, and ML across Iceberg, Delta Lake, and Hudi. |
+| **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) | 🦆 Embedded SQL | Fast in-process analytical database with native Iceberg, Delta Lake, Parquet, and S3 lakehouse extensions. |
+| **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers) | ⚡ Real-Time OLAP | MPP analytical database supporting federated lakehouse queries over Iceberg, Hudi, Hive, and Paimon. |
+| **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers) | 🔍 Federated SQL | Distributed SQL query engine built for fast interactive analytics across Iceberg, Delta Lake, and object stores. |
+| **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers) | 🌟 Lakehouse OLAP | Sub-second MPP lakehouse engine with vectorized execution and native Apache Iceberg/Delta/Hudi catalogs. |
+| **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers) | 🧊 Open Table Format | High-performance open table format for huge analytic datasets with ACID transactions, time travel, and hidden partitioning. |
+| **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers) | 🔺 Open Table Format | Open-source storage framework bringing ACID transactions, scalable metadata, and UniForm interoperability to data lakes. |
+| **[Lance](https://github.com/lancedb/lance)** [![GitHub stars](https://img.shields.io/github/stars/lancedb/lance?style=social&color=white)](https://github.com/lancedb/lance/stargazers) | 🤖 AI Lakehouse Format | Modern columnar data format optimized for multimodal AI, vector search, and zero-copy random access. |
+| **[Apache Hudi](https://github.com/apache/hudi)** [![GitHub stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers) | 🔄 Streaming Lakehouse | Transactional data lakehouse platform built for incremental processing, upserts, and streaming ingestion. |
+| **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers) | 🌿 Data Version Control | Git-like branching, committing, and zero-copy time travel for object-storage data lakehouses. |
+| **[Unity Catalog](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers) | 🗂️ Universal Catalog | Open-source multimodal catalog for data and AI supporting Delta Lake, Apache Iceberg (UniForm), and governance. |
+| **[Apache Paimon](https://github.com/apache/paimon)** [![GitHub stars](https://img.shields.io/github/stars/apache/paimon?style=social&color=white)](https://github.com/apache/paimon/stargazers) | 🌊 Streaming Table Format | Lakehouse format enabling real-time streaming updates and high-speed OLAP queries with Apache Flink & Spark. |
+| **[Apache Polaris](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers) | 🧭 Iceberg REST Catalog | Open-source, vendor-neutral Iceberg REST catalog for multi-engine interoperability and fine-grained RBAC. |
+| **[Project Nessie](https://github.com/projectnessie/nessie)** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers) | 🧬 Transactional Catalog | Git-like transactional catalog for Apache Iceberg enabling multi-table atomic commits and branching. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Lakehouse&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lakehouse&Date)
+
+---
+
+## 💖 Support
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with the data engineering community!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are always welcome! Please feel free to submit a Pull Request to add new Cloud Data Lakehouse platforms, open-source table formats, catalogs, or query engines.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and star counts are subject to change. Always verify current pricing and licensing directly with each vendor or repository.

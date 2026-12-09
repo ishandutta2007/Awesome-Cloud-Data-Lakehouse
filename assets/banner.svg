@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="50%" stop-color="#0d1f36"/>
+      <stop offset="100%" stop-color="#102a43"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="200" cy="90" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;250;200" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="230" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;970;1020" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <path d="M 40 270 Q 300 220 600 265 T 1160 250" fill="none" stroke="url(#accent-grad)" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" values="0;-32" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 40 50 Q 350 90 650 45 T 1160 65" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="6 10">
+    <animate attributeName="stroke-dashoffset" values="0;32" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Floating Lakehouse Layer Pills (Bottom, below title/subtitle) -->
+  <g transform="translate(155, 232)" opacity="0.9">
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="80" y="21" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Apache Iceberg</text>
+  </g>
+  <g transform="translate(335, 232)" opacity="0.9">
+    <rect x="0" y="0" width="150" height="32" rx="16" fill="#0f2942" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="75" y="21" text-anchor="middle" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Delta Lake</text>
+  </g>
+  <g transform="translate(505, 232)" opacity="0.9">
+    <rect x="0" y="0" width="190" height="32" rx="16" fill="#0f2942" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="95" y="21" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">DuckDB &amp; Trino</text>
+  </g>
+  <g transform="translate(715, 232)" opacity="0.9">
+    <rect x="0" y="0" width="165" height="32" rx="16" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="82" y="21" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Unity &amp; Polaris</text>
+  </g>
+  <g transform="translate(900, 232)" opacity="0.9">
+    <rect x="0" y="0" width="145" height="32" rx="16" fill="#0f2942" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="72" y="21" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">ClickHouse</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Protected, Clear) -->
+  <text x="600" y="122" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+    Awesome Cloud Data Lakehouse
+  </text>
+  <rect x="440" y="140" width="320" height="3" rx="1.5" fill="url(#accent-grad)"/>
+  <text x="600" y="178" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400">
+    Curated Directory of Open Table Formats, Catalogs, Query Engines &amp; SaaS Lakehouses
+  </text>
+</svg>
