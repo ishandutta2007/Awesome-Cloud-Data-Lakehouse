@@ -176,13 +176,18 @@ Below is a detailed comparison of commercial Cloud Data Lakehouse platforms and 
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Lakehouse&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lakehouse&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Lakehouse&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lakehouse&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with the data engineering community!
+Thank you for exploring **Awesome Cloud Data Lakehouse**! If you found this directory helpful, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new lakehouse tools or updates
+- 📢 **Sharing** it with your data engineering and analytics community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation
 
 ---
 
